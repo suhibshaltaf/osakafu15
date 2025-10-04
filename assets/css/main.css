@@ -10,3 +10,7 @@ body{
 .navbar-nav .nav-link.active, .navbar-nav .nav-link.show{
     color: var(--maincolor);
 }
+ .projects .nav-tabs .nav-item.show .nav-link, .nav-tabs .nav-link{
+    color: var(--maincolor);
+}
+ 
