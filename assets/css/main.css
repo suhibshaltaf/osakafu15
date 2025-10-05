@@ -1,7 +1,12 @@
 :root{
     --maincolor:#fe3173;
+    --mainfont:"open sans",sans-serif;
 }
-body{
+
+.text-main{
+    color: var(--maincolor);
+}
+.body{
     height: 5000px;
 }
  
@@ -14,3 +19,25 @@ body{
     color: var(--maincolor);
 }
  
+
+.hero{
+    background-image: url(./../img/bg.jpg);
+    background-size: cover ;
+    background-position: center;
+}
+.icon{
+    width: 35px;
+    height: 35px;
+    border: 1px solid #222222;
+    transition: all .5s;
+    -webkit-transition: all .5s;
+    -moz-transition: all .5s;
+    -ms-transition: all .5s;
+    -o-transition: all .5s;
+    cursor: pointer;
+}
+.hero h1{
+    font-size: 48px;
+} .icon:hover{
+    border-color: #fff;
+}
